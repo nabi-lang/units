@@ -2,7 +2,7 @@
 // factors compare exactly, rounded ones to their 7 printed digits.
 
 use pkg::DynUnit;
-use pkg::symbols::{acre, atm, au, Btu, cal, cm, deg, g, dyne, ft, gal, gauss, h, hp, inch, kgf, km, kn, kWh, lb, lbf, ly, mi, min, mmHg, mph, nmi, oz, pc, psi, Torr, yd, yr};
+use pkg::symbols::{Btu, Torr, acre, atm, au, cal, cm, deg, dyne, ft, g, gal, gauss, h, hp, inch, kWh, kgf, km, kn, lb, lbf, ly, mi, min, mmHg, mph, nmi, oz, pc, psi, yd, yr};
 use pkg::tests::suite::{expect, rel};
 use pkg::unit::catalogue;
 use pkg::unit::prefix::Prefix;

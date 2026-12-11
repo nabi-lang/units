@@ -2,7 +2,7 @@
 // docs give.
 
 use pkg::Measure;
-use pkg::symbols::{ft, h, km, m, mi, s, degF, kelvin};
+use pkg::symbols::{degF, ft, h, kelvin, km, m, mi, s};
 use pkg::tests::suite::{expect, rel};
 
 #[test]

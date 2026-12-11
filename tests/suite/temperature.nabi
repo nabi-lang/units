@@ -1,6 +1,6 @@
 // Temperature scales: fixed points, round trips, and the affine rules.
 
-use pkg::symbols::{degC, degF, degR, K, kelvin, mK};
+use pkg::symbols::{K, degC, degF, degR, kelvin, mK};
 use pkg::temperature::Scale;
 use pkg::tests::suite::{close, expect};
 use pkg::{DynUnit, Measure, Temperature};

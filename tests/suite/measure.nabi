@@ -1,7 +1,7 @@
 // Dynamic quantities: arithmetic, conversion, and the static bridge.
 
 use pkg::kinds::{Energy, Velocity};
-use pkg::symbols::{km, h};
+use pkg::symbols::{h, km};
 use pkg::tests::suite::{expect, message, rel};
 use pkg::{DynUnit, Measure, Quantity, UnitError};
 
