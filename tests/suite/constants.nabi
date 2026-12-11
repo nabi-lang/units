@@ -1,6 +1,6 @@
 // CODATA values, and the identities that tie them together.
 
-use pkg::constants::{a_0, alpha, atm, c, codata, e, epsilon_0, eV, F, G, g_n, h, hbar, k_B, lookup, m_e, m_p, m_u, mu_0, mu_B, N_A, R, R_inf, r_e, sigma, Z_0, ħ, α, ε₀, μ₀};
+use pkg::constants::{F, G, N_A, R, R_inf, Z_0, a_0, alpha, atm, c, codata, e, eV, epsilon_0, g_n, h, hbar, k_B, lookup, m_e, m_p, m_u, mu_0, mu_B, r_e, sigma, ħ, α, ε₀, μ₀};
 use pkg::tests::suite::{expect, rel};
 
 #[test]
